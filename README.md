@@ -1,6 +1,6 @@
 # React Dvops AWS
 
-This project is a React application designed to demonstrate deployment on AWS EC2. Below are the details regarding the project setup, usage, and deployment.
+This project is a React application designed to demonstrate deployment on AWS EC2. Below are the details regarding the project setup, usage, and deployment. 
 
 ## Project Structure
 
